@@ -29,4 +29,4 @@ Implanto agentes de IA que atendem pacientes no WhatsApp para clínicas médicas
 
 ### 📫 Contato
 
-[LinkedIn](https://www.linkedin.com/in/pedrovictor1) · [e-mail](mailto:SEU-EMAIL-AQUI)
+[LinkedIn](https://www.linkedin.com/in/pedrovictor1) · [e-mail](mailto:pedromonteirofidelis47@gmail.com)
