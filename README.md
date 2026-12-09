@@ -21,4 +21,4 @@ LLMs Prompt Engineering Function Calling PHP APIs REST Chatwoot WhatsApp Git
 
 📫 Contato - pedromonteirofidelis47@gmail.com
 
-LinkedIn
+LinkedIn - https://www.linkedin.com/in/pedrovictor1/
