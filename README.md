@@ -1,7 +1,7 @@
 # Olá, eu sou o Pedro Victor 👋
 
 **Desenvolvedor de IA | Agentes de atendimento com LLMs | PHP**
-Brasília, DF · Formado em Engenharia de Software (UNICEPLAC) · Inglês Intermediário
+Brasília, DF · Formado em Engenharia de Software (UNICEPLAC) · Inglês Avançado
 
 Implanto agentes de IA que atendem pacientes no WhatsApp para clínicas médicas: a IA tira dúvidas, valida convênio, busca horários na agenda real e agenda consultas, e transfere para a equipe humana quando precisa.
 
